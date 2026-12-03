@@ -1,4 +1,4 @@
-from __future__ import annotations
+﻿from __future__ import annotations
 
 from pathlib import Path
 
@@ -62,3 +62,4 @@ class InferenceService:
         detections, keep_indices = self._extract_result(result)
         self._filter_result_boxes(result, keep_indices)
         return result.plot(), detections
+# TODO(perf): 批量推理时复用 session，避免每次请求重复加载权重

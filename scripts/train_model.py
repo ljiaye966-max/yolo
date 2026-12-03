@@ -1,4 +1,4 @@
-from __future__ import annotations
+﻿from __future__ import annotations
 
 import argparse
 import sys
@@ -17,3 +17,4 @@ def main() -> int:
 
 
 if __name__ == "__main__": raise SystemExit(main())
+# TODO(dataset): 训练前校验 data.yaml 的类别顺序与 datasets/processed 转换产物一致

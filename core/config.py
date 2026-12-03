@@ -1,4 +1,4 @@
-from __future__ import annotations
+﻿from __future__ import annotations
 
 from functools import lru_cache
 import os
@@ -85,3 +85,4 @@ def safe_project_path(candidate: str | Path, *, allow_raw_write: bool = False) -
     if not allow_raw_write and (resolved == raw_dir or raw_dir in resolved.parents):
         raise ValueError("raw data is read-only for conversion and agent tools")
     return resolved
+# TODO(camera): 支持从环境变量覆盖 camera_imgsz，便于不同工位复用同一份配置
